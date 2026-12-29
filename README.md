@@ -1,2 +1,2 @@
-# 2027-
+# 2027Electronic-Competition
 基于stm32f103c8t6的电赛准备仓库，记录电赛学习过程和各类小项目
